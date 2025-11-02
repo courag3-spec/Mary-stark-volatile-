@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BluWigo Crypto Recovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>BluWigo Crypto Recovery</h1>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <section id="hero">
+    <h2>Recover Lost or Stolen Crypto — Fast, Legal & Transparent</h2>
+    <p>We help trace and report stolen assets with blockchain analysis and exchange collaboration.</p>
+    <button onclick="showSection('form')">Start Recovery Case</button>
+  </section>
+
+  <section id="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Submit Case</h3>
+        <p>Provide details like wallet and TXID.</p>
+      </div>
+      <div class="step">
+        <h3>2. Investigation</h3>
+        <p>We trace transactions across blockchains.</p>
+      </div>
+      <div class="step">
+        <h3>3. Collaboration</h3>
+        <p>We contact exchanges and authorities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="form" class="hidden">
+    <h2>Submit Your Case</h2>
+    <form id="caseForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="text" id="wallet" placeholder="Wallet Address" required />
+      <input type="text" id="txid" placeholder="Transaction ID (TXID)" required />
+      <textarea id="description" placeholder="Briefly explain what happened..." required></textarea>
+      <input type="file" id="evidence" />
+      <label><input type="checkbox" required /> I understand this is not a guaranteed recovery.</label>
+      <button type="submit">Submit Case</button>
+    </form>
+    <p id="caseResult"></p>
+  </section>
+
+  <section id="track">
+    <h2>Track Your Case</h2>
+    <input type="text" id="caseIdInput" placeholder="Enter Case ID" />
+    <button onclick="trackCase()">Track</button>
+    <p id="caseStatus"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 BluWigo | Secure & Transparent Crypto Recovery</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
